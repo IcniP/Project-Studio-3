@@ -5,11 +5,11 @@
 
 ## Anggota Kelompok
 
-| No. | Nama | NIM |
-| --- | --- | --- |
-| 1 | Awi Septian Prasetyo | `123140201` |
-| 2 | Dzaky Pramadhani | `123140208` |
-| 3 | M Farisi Suyitno | `123140152` |
+| No. | Nama | NIM | GitHub |
+| --- | --- | --- | --- |
+| 1 | Awi Septian Prasetyo | `123140201` | [@Awesome1209](https://github.com/Awesome1209) |
+| 2 | Dzaky Pramadhani | `123140208` | [@WillJe65](https://github.com/WillJe65) |
+| 3 | M Farisi Suyitno | `123140152` | [@IcniP](https://github.com/IcniP) |
 
 ## Gambaran Umum Eksperimen Notebook
 
